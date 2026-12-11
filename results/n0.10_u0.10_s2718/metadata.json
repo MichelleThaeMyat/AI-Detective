@@ -1,0 +1,10 @@
+{
+  "data": "datasets/animals.json",
+  "seed": 2718,
+  "noise": 0.1,
+  "unknown": 0.1,
+  "episodes": 50000,
+  "eval_episodes": 5000,
+  "budget": 20,
+  "out": "results"
+}

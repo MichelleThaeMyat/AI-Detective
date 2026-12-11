@@ -1,0 +1,16 @@
+/* The game stays in one centered, dark panel on desktop and mobile. */
+.stApp {background:#191919;color:#f6f6f6;font-family:Inter,Arial,sans-serif}
+header[data-testid=stHeader] {background:transparent}
+.stMainBlockContainer, section.main .block-container {max-width:960px;padding-top:3.5rem}
+.hero{text-align:center;border:1px solid #383838;border-radius:18px;background:#212121;padding:24px 16px 30px}
+.hero h1{font-size:clamp(36px,5vw,50px);letter-spacing:-.045em;color:#fafafa;margin:0;padding:0}
+.hero .symbol{font-size:35px;filter:grayscale(1);margin:14px 0 6px}
+.hero h2,.prompt h2{color:#fafafa;font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;padding:0;margin:0}
+.prompt{text-align:center;padding:16px 0 4px}.prompt small,.result small{display:block;color:#bababa;margin:0 0 8px}
+.talk{display:flex;flex-direction:column;gap:10px;padding:10px 0;max-height:330px;overflow:auto;flex-direction:column-reverse}
+.turn{display:flex;flex-direction:column;gap:7px}.ask,.reply{max-width:85%;padding:9px 15px;border-radius:13px;align-self:flex-start;background:#292929;color:#fafafa}
+.reply{align-self:flex-end;background:#363b47}.result{display:flex;align-items:center;gap:20px;border-top:1px solid #444;padding:20px 0}.result h2{color:#fff;margin:0;padding:0;font-size:38px}
+.result img,.portrait{width:118px;height:118px;object-fit:cover;border-radius:15px}.portrait{display:grid;place-items:center;background:#303540;color:#fff;font-size:38px}.result a{font-size:12px;color:#bed7e8}
+.stMain [data-testid=stButton] button{width:100%;min-height:52px;border:1px solid #555;background:#242424;color:white;border-radius:11px}
+.stMain [data-testid=stButton] button:hover{background:#354148;border-color:#b2c9cc}
+@media(max-width:600px){.stMainBlockContainer{padding-left:16px;padding-right:16px}.hero{padding:18px 10px}.result img,.portrait{width:86px;height:86px}.result h2{font-size:30px}}

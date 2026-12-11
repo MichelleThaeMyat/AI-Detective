@@ -1,0 +1,56 @@
+[
+  {
+    "method": "M0",
+    "questions": 16.0192,
+    "base_reward": -0.52968,
+    "confidence": 0.810625240742233,
+    "episodes": 5000,
+    "accuracy": 0.4354,
+    "top3_accuracy": 0.6746
+  },
+  {
+    "method": "M1",
+    "questions": 9.7178,
+    "base_reward": -0.19134500000000002,
+    "confidence": 0.9654435025297545,
+    "episodes": 5000,
+    "accuracy": 0.5258,
+    "top3_accuracy": 0.67
+  },
+  {
+    "method": "M2",
+    "questions": 16.0,
+    "base_reward": -0.10280000000000018,
+    "confidence": 0.8440264032320661,
+    "episodes": 5000,
+    "accuracy": 0.6486,
+    "top3_accuracy": 0.7848
+  },
+  {
+    "method": "M3",
+    "questions": 20.0,
+    "base_reward": -0.004400000000000052,
+    "confidence": 0.907193057967478,
+    "episodes": 5000,
+    "accuracy": 0.7478,
+    "top3_accuracy": 0.8676
+  },
+  {
+    "method": "M4",
+    "questions": 20.0,
+    "base_reward": 0.020399999999999942,
+    "confidence": 0.8926590116984539,
+    "episodes": 5000,
+    "accuracy": 0.7602,
+    "top3_accuracy": 0.8624
+  },
+  {
+    "method": "M5",
+    "questions": 15.9742,
+    "base_reward": 0.08984499999999997,
+    "confidence": 0.7483056285936577,
+    "episodes": 5000,
+    "accuracy": 0.7446,
+    "top3_accuracy": 0.8564
+  }
+]

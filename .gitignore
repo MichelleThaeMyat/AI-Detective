@@ -1,0 +1,31 @@
+# Keep local credentials and private configuration out of commits.
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+.ssh/
+.netrc
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+client_secret*.json
+service-account*.json
+
+# Ignore local environments and machine-generated files.
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Cluster records can contain account details and local paths.
+/logs/
+/analysis/slurm_execution_records.txt
+
+# Submission packages and recordings can contain personal details.
+/Submission/

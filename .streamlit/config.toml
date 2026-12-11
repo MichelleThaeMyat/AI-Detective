@@ -1,0 +1,7 @@
+# Match the dark reference across the game and native controls.
+[theme]
+base = "dark"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#272727"
+textColor = "#f6f6f6"
+primaryColor = "#a5c8d2"
