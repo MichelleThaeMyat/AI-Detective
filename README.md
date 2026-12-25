@@ -11,7 +11,4 @@ From the project root on this Mac, run:
 .venv/bin/python -m streamlit run app/app.py
 ```
 
-The default is M5 with 10% simulated flips and 10% unknown replies during training (seed 11). Open the sidebar to switch policy or configuration. Think of an animal from the supported list and answer each question. The app shows the conversation and final prediction. The giraffe, moose, tiger and cow have bundled illustrative portraits. Other animal photos use Wikipedia when available. Offline games can finish without a photo. Feedback stays in the current session.
-
-Open the individual files in Submission/ for the latest materials. The rehearsal video has timed captions and no narration.
-# AI-Detective
+The default is M5 with 10% simulated flips and 10% unknown replies during training (seed 11). Open the sidebar to switch policy or configuration. Think of an animal from the supported list and answer each question. The app shows the conversation and final prediction. The giraffe, moose, tiger and cow have bundled illustrative portraits. 
