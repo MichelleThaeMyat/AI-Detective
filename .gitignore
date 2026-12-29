@@ -16,6 +16,20 @@ id_ed25519
 credentials.json
 client_secret*.json
 service-account*.json
+*service_account*.json
+.gnupg/
+.kube/
+.docker/config.json
+.npmrc
+.pypirc
+.pgpass
+id_dsa
+id_ecdsa
+*.jks
+*.keystore
+secrets.json
+secrets.yaml
+secrets.yml
 
 # Ignore local environments and machine-generated files.
 .venv/
@@ -23,7 +37,10 @@ __pycache__/
 *.py[cod]
 .DS_Store
 
-# Cluster records can contain account details and local paths.
+# Keep cluster scripts, output, and execution records local.
+/slurm/
+slurm-*.out
+slurm-*.err
 /logs/
 /analysis/slurm_execution_records.txt
 
